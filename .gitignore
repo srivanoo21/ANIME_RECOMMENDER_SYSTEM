@@ -1,6 +1,6 @@
 venv/
-.env/
-
+.env
+*.env
 logs/
 anime_recommender.egg-info/
 
